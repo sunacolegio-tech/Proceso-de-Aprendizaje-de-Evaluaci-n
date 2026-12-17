@@ -1,0 +1,111 @@
+/* ESTILOS GENERALES */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fcf9;
+    color: #333;
+}
+/* MENÚ */
+.navbar-brand {
+    font-size: 22px;
+}
+.nav-link {
+    font-weight: bold;
+}
+.nav-link:hover {
+    color: #d1e7dd !important;
+}
+.bg-verde {
+    background-color: #198754 !important;
+}
+/* CARRUSEL */
+.imagen-carrusel {
+    height: 440px;
+    object-fit: cover;
+    filter: brightness(0.75);
+}
+/* SERVICIOS */
+.servicio {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+.servicio:hover {
+    transform: translateY(-5px);
+}
+.icono-servicio {
+    font-size: 45px;
+    color: #198754;
+}
+/* PIE DE PÁGINA */
+footer {
+    background-color: #198754;
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .imagen-carrusel {
+        height: 260px;
+    }
+    .navbar-brand {
+        font-size: 19px;
+    }
+}
+/* ENCABEZADOS DE PÁGINAS */
+.encabezado-pagina {
+    background-color: #287a58;
+}
+.fondo-claro {
+    background-color: #eef7f1;
+}
+.titulo-seccion {
+    color: #198754;
+}
+/* TARJETAS DE SERVICIOS */
+.servicio,
+.tarjeta-hover {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.servicio:hover,
+.tarjeta-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+.card-body {
+    line-height: 1.6;
+}
+/* TARJETAS DE INFORMACIÓN */
+.card-body {
+    line-height: 1.6;
+}
+/* FORMULARIO */
+form .form-control,
+form .form-select {
+    border-radius: 8px;
+}
+form .form-control:focus,
+form .form-select:focus {
+    border-color: #287a58;
+    box-shadow: 0 0 0 0.2rem rgba(40, 122, 88, 0.20);
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .encabezado-pagina h1 {
+        font-size: 28px;
+    }
+    .encabezado-pagina p {
+        font-size: 16px;
+    }
+}
+/* ICONOS */
+.icono-servicio {
+    font-size: 36px;
+    color: #198754;
+    min-width: 35px;
+}
+
+.información p {
+    margin-bottom: 8px;
+}

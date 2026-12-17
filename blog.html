@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Clínica Veterinaria La Molina</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- NAVBAR GLOBAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-verde sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill me-1"></i>
+                Vet La Molina
+            </a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" 
+                    aria-controls="menuPrincipal" 
+                    aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ENCABEZADO -->
+    <header class="encabezado-pagina text-center text-white py-5">
+        <div class="container">
+            <h1 class="fw-bold">Blog Veterinario</h1>
+            <p class="lead mb-0">Guías prácticas de prevención, nutrición y bienestar escritas por nuestros especialistas.</p>
+        </div>
+    </header>
+    <!-- CONTENIDO: TARJETA HORIZONTALES -->
+    <main class="container py-5">
+        <div class="row g-4 align-items-start">
+            <!-- COLUMNA PRINCIPAL -->
+            <div class="col-lg-8">
+                <h2 class="fw-bold titulo-seccion mb-4">Últimos Artículos</h2>
+                <!-- Artículo 1 -->
+                <div class="card mb-4 border-0 tarjeta-hover overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="imagenes/Calendario.jpg" class="img-fluid h-100 w-100" style="object-fit: cover; min-height: 200px;" alt="Calendario de vacunación en cachorros">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body d-flex flex-column h-100">
+                                <span class="badge bg-success align-self-start mb-2">Medicina Preventiva</span>
+                                <h5 class="card-title fw-bold">Calendario de vacunación en cachorros y gatitos</h5>
+                                <p class="card-text text-muted small">Conoce las etapas clave para proteger a tu mascota desde sus primeras semanas de vida y cuándo aplicar sus refuerzos anuales.</p>
+                                <p class="text-muted small mb-3"><i class="bi bi-calendar3 me-1"></i>Publicado el 10 de Diciembre, 2026</p>
+                                <div class="mt-auto">
+                                    <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalArticulo1">
+                                        Leer artículo completo
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Artículo 2 -->
+                <div class="card mb-4 border-0 tarjeta-hover overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="imagenes/Alimentos.jpg" class="img-fluid h-100 w-100" style="object-fit: cover; min-height: 200px;" alt="Alimentación saludable para mascotas">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body d-flex flex-column h-100">
+                                <span class="badge bg-success align-self-start mb-2">Nutrición</span>
+                                <h5 class="card-title fw-bold">¿Cómo elegir el alimento ideal según la edad de tu mascota?</h5>
+                                <p class="card-text text-muted small">Diferencias nutricionales entre etapas cachorro, adulto y senior para evitar el sobrepeso y cuidar sus articulaciones.</p>
+                                <p class="text-muted small mb-3"><i class="bi bi-calendar3 me-1"></i>Publicado el 14 de Diciembre, 2026</p>
+                                <div class="mt-auto">
+                                    <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalArticulo2">
+                                        Leer artículo completo
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- TEMAS Y BLOQUES SOBRE EL EQUIPO -->
+            <aside class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 mb-4">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold titulo-seccion mb-3">Temas Frecuentes</h5>
+                        <div class="d-grid gap-2">
+                            <a href="noticias.html" class="btn btn-outline-success text-start">
+                                <i class="bi bi-shield-check me-2"></i>Vacunación y Desparasitación (12)
+                            </a>
+                            <a href="tienda.html" class="btn btn-outline-success text-start">
+                                <i class="bi bi-bag-heart me-2"></i>Nutrición y Dietas Clínicas (9)
+                            </a>
+                            <a href="contactos.html" class="btn btn-outline-success text-start">
+                                <i class="bi bi-heart-pulse me-2"></i>Cuidados en Casa y Higiene (15)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 shadow-sm rounded-4 bg-white">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold titulo-seccion mb-2">
+                            <i class="bi bi-people-fill me-1"></i>Sobre Nuestro Equipo
+                        </h5>
+                        <p class="text-muted small mb-3">Somos médicos veterinarios comprometidos con la educación de tutores responsables en La Molina, compartiendo información clara y verificada para el bienestar animal.</p>
+                        <a href="nosotros.html" class="btn btn-success btn-sm">Conocer especialistas</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <!-- MODALES DE LECTURA DE ARTÍCULOS -->
+    <div class="modal fade" id="modalArticulo1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-verde text-white">
+                    <h5 class="modal-title fw-bold">Calendario de Vacunación</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>El esquema preventivo inicia entre las 6 y 8 semanas de edad previa desparasitación interna. En perros incluye vacunas séxtuple y antirrábica; en gatos, triple felina y leucemia según evaluación clínica.</p>
+                    <p class="mb-0">Recuerda evitar paseos en parques públicos hasta completar las dosis iniciales.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalArticulo2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-verde text-white">
+                    <h5 class="modal-title fw-bold">Nutrición por Etapas de Vida</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Los cachorros requieren mayor aporte energético y calcio balanceado; los adultos necesitan mantener masa muscular magra; y los pacientes senior se benefician de fórmulas con condroprotectores y menor sodio.</p>
+                    <p class="mb-0">Consulta en nuestra clínica para calcular la ración diaria exacta según peso.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER GLOBAL -->
+     <footer class="bg-verde text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="fw-bold mb-1">Clínica Veterinaria La Molina</p>
+            <p class="mb-0 small">&copy; 2026 Clínica Veterinaria La Molina - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Clínica Veterinaria La Molina</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- NAVBAR GLOBAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-verde sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill me-1"></i>
+                Vet La Molina
+            </a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" 
+                    aria-controls="menuPrincipal" 
+                    aria-expanded="false" 
+                    aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ENCABEZADO -->
+    <header class="encabezado-pagina text-center text-white py-5">
+        <div class="container">
+            <h1 class="fw-bold">Novedades y Avisos de la Clínica</h1>
+            <p class="lead mb-0">Entérate de campañas de vacunación, comunicados importantes y horarios especiales.</p>
+        </div>
+    </header>
+    <!-- ALERTAS CATEGORIZADAS -->
+    <main class="container py-5">
+        <div class="row g-4">
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="col-lg-7">
+                <h2 class="fw-bold titulo-seccion mb-3">Alertas Categorizadas</h2>
+                <ul class="nav nav-tabs mb-3" id="tabsAlertas" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active text-dark fw-bold" id="tab-todas"
+                                data-bs-toggle="tab"
+                                data-bs-target="#panel-todas"
+                                type="button"
+                                role="tab"
+                                aria-selected="true">
+                            <i class="bi bi-list-ul me-1"></i>Todas (3)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-success fw-bold" id="tab-exito"
+                                data-bs-toggle="tab"
+                                data-bs-target="#panel-exito"
+                                type="button"
+                                role="tab"
+                                aria-selected="false">
+                            <i class="bi bi-check-circle-fill me-1"></i>Éxito (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-danger fw-bold" id="tab-critico"
+                                data-bs-toggle="tab"
+                                data-bs-target="#panel-critico"
+                                type="button"
+                                role="tab"
+                                aria-selected="false">
+                            <i class="bi bi-exclamation-triangle-fill me-1"></i>Crítico (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-warning fw-bold" id="tab-aviso"
+                                data-bs-toggle="tab"
+                                data-bs-target="#panel-aviso"
+                                type="button"
+                                role="tab"
+                                aria-selected="false">
+                            <i class="bi bi-info-circle-fill me-1"></i>Aviso (1)
+                        </button>
+                    </li>
+                </ul>
+                <div class="tab-content bg-white p-4 rounded-4 shadow-sm border" id="contenidoTabsAlertas">
+                    <!-- TODAS -->
+                    <div class="tab-pane fade show active" id="panel-todas" role="tabpanel">
+                        <h5 class="fw-bold mb-3">Registro Completo de Avisos</h5>
+                        <div class="alert alert-success d-flex align-items-center" role="alert">
+                            <i class="bi bi-check-circle-fill fs-5 me-2"></i>
+                            <div><strong>[Éxito]</strong> Nuevo lote de vacunas anuales y antiparasitarios disponible en sede La Molina.</div>
+                        </div>
+                        <div class="alert alert-danger d-flex align-items-center" role="alert">
+                            <i class="bi bi-exclamation-triangle-fill fs-5 me-2"></i>
+                            <div><strong>[Crítico]</strong> Precaución por golpe de calor en paseos entre 11:00 a.m. y 4:00 p.m.</div>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-center mb-0" role="alert">
+                            <i class="bi bi-info-circle-fill fs-5 me-2"></i>
+                            <div><strong>[Aviso]</strong> Horario especial de atención por fiestas de fin de año: 9:00 a.m. a 3:00 p.m.</div>
+                        </div> 
+                    </div>
+                    <!-- ÉXITO -->
+                    <div class="tab-pane fade" id="panel-exito" role="tabpanel">
+                        <div class="alert alert-success d-flex align-items-center mb-0" role="alert">
+                            <i class="bi bi-check-circle-fill fs-5 me-2"></i>
+                            <div><strong>[Éxito]</strong> Nuevo lote de vacunas anuales y antiparasitarios disponible en sede La Molina.</div>
+                        </div> 
+                    </div>
+                    <!-- CRÍTICO -->
+                    <div class="tab-pane fade" id="panel-critico" role="tabpanel">
+                        <div class="alert alert-danger d-flex align-items-center mb-0" role="alert">
+                            <i class="bi bi-exclamation-triangle-fill fs-5 me-2"></i>
+                            <div><strong>[Crítico]</strong> Precaución por golpe de calor en paseos entre 11:00 a.m. y 4:00 p.m.</div>
+                        </div> 
+                    </div>
+                    <!-- AVISO -->
+                    <div class="tab-pane fade" id="panel-aviso" role="tabpanel">
+                        <div class="alert alert-warning d-flex align-items-center mb-0" role="alert">
+                            <i class="bi bi-info-circle-fill fs-5 me-2"></i>
+                            <div><strong>[Aviso]</strong> Horario especial de atención por fiestas de fin de año: 9:00 a.m. a 3:00 p.m.</div>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+            <!-- COLUMNAS DERECHA -->
+            <div class="col-lg-5">
+                <h2 class="fw-bold titulo-seccion mb-3">Novedades Frecuentes</h2>
+                <div class="accordion shadow-sm" id="acordeonNovedades">
+                    <div class="accordion-item">
+                        <h2 class="accordion-item">
+                            <button class="accordion-button fw-bold" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#itemNovedad1">
+                                ¿Cuándo es la próxima campaña de vacunación?
+                            </button>
+                        </h2>
+                        <div id="itemNovedad1" class="accordion-collapse collapse show" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small">
+                                Este <strong>sábado 19 de diciembre</strong> realizaremos nuestra campaña preventiva con descuento en consulta general y desparasitación en Jirón Los Damascos 433.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#itemNovedad2"
+                                    aria-expanded="false"
+                                    aria-controls="itemNovedad2">
+                                ¿Cómo agendo una cita previa o delivery?
+                            </button>
+                        </h2>
+                        <div id="itemNovedad2" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small">
+                                Puedes escribirnos directamente desde la sección <a href="contactos.html" class="text-success fw-bold">Contactos</a> o llamarnos al <strong>982 002 904</strong> para confirmar disponibilidad.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" 
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#itemNovedad3"
+                                    aria-expanded="false"
+                                    aria-controls="itemNovedad3">
+                                ¿Qué requisitos necesito para la primera consulta?
+                            </button>
+                        </h2>
+                        <div id="itemNovedad3" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small">
+                                Solo trae el carnet de vacunación anterior (si cuenta con uno) y traslada a tu mascota con correa o transportadora segura.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- FOOTER GLOBAL -->
+     <footer class="bg-verde text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="fw-bold mb-1">Clínica Veterinaria La Molina</p>
+            <p class="mb-0 small">&copy; 2026 Clínica Veterinaria La Molina - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

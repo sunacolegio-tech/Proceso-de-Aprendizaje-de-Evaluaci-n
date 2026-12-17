@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Clínica Veterinaria La Molina</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- NAVBAR GLOBAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-verde sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill me-1"></i>
+                Vet La Molina
+            </a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" 
+                    aria-controls="menuPrincipal" 
+                    aria-expanded="false" 
+                    aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ENCABEZADO -->
+    <header class="encabezado-pagina text-center text-white py-5">
+        <div class="container">
+            <h1 class="fw-bold">Nuestra Tienda Veterinaria</h1>
+            <p class="lead">Alimentos medicados, antiparasitarios y accesorios aprobados por nuestros especialistas.</p>
+            <button type="button" class="btn btn-light btn-ms mt-2"
+                    data-bs-toggle="popover"
+                    data-bs-placement="bottom"
+                    title="Envíos en La Molina y alrededores"
+                    data-bs-content="Entrega el mismo día para pedidos realizados antes de las 5:00 p.m. o recojo gratuito en clínica.">
+                <i class="bi bi-truck text-success me-1"></i>Información de Envíos
+            </button>
+        </div>
+    </header>
+    <!-- COLUMNAS -->
+    <main class="container py-5">
+        <ul class="nav nav-tabs mb-4" id="tabsTienda" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-bold text-success"
+                        id="tab-nutricion"
+                        data-bs-toggle="tab"
+                        data-bs-target="#panel-nutricion"
+                        type="button"
+                        role="tab"
+                        aria-controls="panel-nutricion"
+                        aria-selected="true">
+                    <i class="bi bi-capsule me-1"></i>Alimentos y Farmacia
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link fw-bold text-success"
+                        id="tab-accesorios"
+                        data-bs-toggle="tab"
+                        data-bs-target="#panel-accesorios"
+                        type="button"
+                        role="tab"
+                        aria-controls="panel-accesorios"
+                        aria-selected="false">
+                    <i class="bi bi-start me-1"></i>Accesorios e Higiene
+                </button>
+            </li>
+        </ul>
+        <div class="tab-content" id="contenidoTabsTienda">
+            <!-- TABLA 1: ALIMENTOS Y FARMACIA (DE 3 COLUMNAS) -->
+            <div class="tab-fane fabe show active" id="panel-nutricion" role="tabpanel" aria-labelledby="tab-nutricion" tabindex="0">
+                <h3 class="fw-bold titulo-seccion mb-4">Nutrición y Salud Preventiva</h3>
+                <div class="row g-4">
+                    <!-- Producto 1 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 tarjeta-hover">
+                            <div class="overflow-hidden bg-white rounded-top" style="height: 240px;">
+                                <img src="imagenes/Alimentos para los perros.jpg" class="w-100 h-100" style="object-fit: contain;" alt="Alimentos Super Premium Perros">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title fw-bold mb-0">Alimento Adulto Balanceado 3kg</h5>
+                                    <span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Com Omega 3 y 6 para pelaje saludable">Stock</span>
+                                </div>
+                                <p class="card-text text-muted small flex-grow-1">Fórmula rica en proteínas digestibles y vitaminas esenciales para perros medianos y grandes.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <span class="fw-bold text-success fs-5">S/ 85.00</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#modalProducto1">
+                                        <i class="bi bi-info-circle me-1"></i>Ficha
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Producto 2 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 tarjeta-hover">
+                            <div class="overflow-hidden bg-white rounded-top" style="height: 240px;">
+                                <img src="imagenes/Alimento para gato.jpg" class="w-100 h-100" style="object-fit: contain; transform: scale(1.18);" alt="Alimento Gatos Esterilizados">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title fw-bold mb-0">Nutrición Gato Indoor 2kg</h5>
+                                    <span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Control de bolas de pelo y pH urinario">Stock</span>
+                                </div>
+                                <p class="card-text text-muted small flex-grow-1">Receta equilibrada con taurina y fibra natural para felinos esterilizados o de interior.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <span class="fw-bold text-success fs-5">S/ 72.00</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#modalProducto2">
+                                        <i class="bi bi-info-circle me-1"></i>Ficha
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Producto 3 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 tarjeta-hover">
+                            <div class="overflow-hidden bg-white rounded-top" style="height: 240px;">
+                                <img src="imagenes/Spray antipulga y garrapatas.jpg" class="w-100 h-100" style="object-fit: contain; transform: scale(1.15);" alt="Antipulgas y Garrapatas">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title fw-bold mb-0">Protección Antipulgas Mensual</h5>
+                                    <span class="badge bg-warning text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="Requiere indicar el peso de tu mascota">Consulta</span>
+                                </div>
+                                <p class="card-text text-muted small flex-grow-1">Tableta masticable de acción rápida contra pulgas, garrapatas y ácaros durante 30 días.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <span class="fw-bold text-success fs-5">S/ 58.00</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#modalProducto3">
+                                        <i class="bi bi-info-circle me-1"></i>Ficha
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- TABLA 2: ACCESORIOS E HIGIENE (DE 3 COLUMNAS) -->
+            <div class="tab-pane fabe" id="panel-accesorios" role="tabpanel" aria-labelledby="tab-accesorios" tabindex="0">
+                <h3 class="fw-bold titulo-seccion mb-4">Accesorios y Cuidado Diario</h3>
+                <div class="row g-4">
+                    <!-- Accesorio 1 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 tarjeta-hover">
+                            <div class="overflow-hidden bg-white rounded-top" style="height: 240px;">
+                                <img src="imagenes/Shampoo.jpg" class="w-100 h-100" style="object-fit: contain;" alt="Shampoo Dermatológico">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title fw-bold mb-0">Shampoo Hipoalergénico</h5>
+                                    <span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Sin parabenos ni fragancias irritantes">Stock</span>
+                                </div>
+                                <p class="card-text text-muted small flex-grow-1">Limpieza suave para pieles sensibles que calma el prurito e hidrata el manto.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <span class="fw-bold text-success fs-5">S/ 42.00</span>
+                                    <a href="contactos.html" class="btn btn-success btn-sm">Reservar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Accesorio 2 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 tarjeta-hover">
+                            <div class="overflow-hidden bg-white rounded-top" style="height: 240px;">
+                                <img src="imagenes/Arnes.jpg" class="w-100 h-100" style="object-fit: contain; transform: scale(1.1);" alt="Arnés Ergonómico">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title fw-bold mb-0">Arnés Ergonómico Acolchado</h5>
+                                    <span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Disponible en tallas S, M y L">Stock</span>
+                                </div>
+                                <p class="card-text text-muted small flex-grow-1">Distribuye la presión en el pecho sin lastimar el cuello durante los paseos diarios.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <span class="fw-bold text-success fs-5">S/ 65.00</span>
+                                    <a href="contactos.html" class="btn btn-success btn-sm">Reservar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Accesorio 3 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 tarjeta-hover">
+                            <div class="overflow-hidden bg-white rounded-top" style="height: 240px;">
+                                <img src="imagenes/Higiene Dental.jpg" class="w-100 h-100" style="object-fit: contain; transform: scale(1.1);" alt="Kit Higiene Dental">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title fw-bold mb-0">Kit Higiene Dental</h5>
+                                    <span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Previene sarro y mal aliento">Stock</span>
+                                </div>
+                                <p class="card-text text-muted small flex-grow-1">Incluye pasta enzimática sabor pollo y cepillo de doble cabezal para perros y gatos.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <span class="fw-bold text-success fs-5">S/ 39.00</span>
+                                    <a href="contactos.html" class="btn btn-success btn-sm">Reservar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- MODALES DE FICHA DE PRODUCTO -->
+    <div class="modal fade" id="modalProducto1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-verde text-white">
+                    <h5 class="modal-title fw-bold">Alimento Adulto Balanceado 3kg</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Indicaciones:</strong> Perros adultos desde 1 año de edad con actividad física moderada.</p>
+                    <p class="mb-0"><strong>Beneficios:</strong> Alta digestibilidad, refuerzo inmunológico con antioxidantes naturales y soporte articular.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalProducto2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-verde text-white">
+                    <h5 class="modal-title fw-bold">Nutrición Gato Indoor 2kg</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Indicaciones:</strong> Gatos adultos esterilizados o que viven dentro del hogar.</p>
+                    <p class="mb-0"><strong>Beneficios:</strong> Control calórico para mantener peso ideal, equilibrio mineral urinario y reducción de bolas de pelo.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalProducto3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-verde text-white">
+                    <h5 class="modal-title fw-bold">Protección Antipulgas Mensual</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Presentaciones:</strong> Dosificado según rango de peso (2-4.5 kg, 4.5-10 kg, 10-20 kg y 20-40 kg).</p>
+                    <p class="mb-0"><strong>Recomendación:</strong> Nuestros médicos verifican el peso exacto de tu mascota antes de la entrega.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contactos.html" class="btn btn-success">Consultar dosis</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER GLOBAL -->
+     <footer class="bg-verde text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="fw-bold mb-1">Clínica Veterinaria La Molina</p>
+            <p class="mb-0 small">&copy; 2026 Clínica Veterinaria La Molina - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
